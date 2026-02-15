@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kigo-gui-framework"
+version = "1.8"
+description = "Added skins (Retro, glass, neon) and a lot of thanks to you for helping me cross 10K downloads in 3 months = D. Refer to examples/ skins-demos.py to see the code. "
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Anand Kumar", email = "swiss.armyknife@icloud.com"}
+]
+keywords = ["pyqt6", "gui", "physics", "pybullet", "simulation", "robotics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Software Development :: User Interfaces"
+]
+
+dependencies = [
+    "PyQt6==6.7.0",
+    "PyQt6-WebEngine==6.7.0",
+    "pybullet>=3.2.5",
+    "pybullet_data"
+]
+
+[project.optional-dependencies]
+full = ["markdown"]
+
+[tool.setuptools.packages.find]
+include = ["kigo*"]
+namespaces = false
